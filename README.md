@@ -116,11 +116,6 @@ A **tokenized pre-IPO / synthetic equity trader** — the most unusual strategy 
 - **CBRS:** Got squeezed short on May 14 (-$4,484 net on the day; two individual fills lost -$10.4K but a simultaneous OPENAI close recovered +$1.8K), held conviction, reshorted May 22 and made it back 6x (+$25,319). Exceptional conviction trade.
 - **INTC/AMD/DRAM:** Opened June 3. No PnL yet — positions still running as of query date (June 7th).
 
-### Copy-trade verdict
-**Not copy-tradeable.** This is discretionary fundamental research — bets on private company valuations. To follow this wallet you need:
-1. The same macro/VC thesis on OpenAI, Anthropic, SpaceX
-2. Conviction to hold through the CBRS-style squeezes
-3. Access to the same tokenized equity markets
 
 The edge is in the research, not the execution mechanics.
 
